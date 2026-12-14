@@ -135,3 +135,9 @@
 ```bash
 cmake -B build
 cmake --build build
+
+**Запуск:**
+
+```bash
+./build/lab05_app
+./build/lad05_tests
