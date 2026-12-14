@@ -112,7 +112,7 @@ std::size_t Tree::hieght() noexcept{
     return help_hieght(root_.get());
 }
 
-std::size_t Tree::help_hieght(const Node* node){
+std::size_t Tree::help_hieght(const Node* node) noexcept{
     if(!node){
         return 0;
     }

@@ -10,7 +10,7 @@ Point::Point(const Point& other): x_(other.x_), y_(other.y_) {
     ++alive_count;
 }
 
-Point::Point(Point&& other): x_(other.x_), y_(other.y_){
+Point::Point(Point&& other) noexcept: x_(other.x_), y_(other.y_){
     ++alive_count;
 }
 
@@ -22,7 +22,7 @@ Point& Point::operator=(const Point& other){
     return *this;
 }
 
-Point& Point::operator=(Point&& other){
+Point& Point::operator=(Point&& other) noexcept{
     if(&other != this){
         x_ = other.x_;
         y_ = other.y_;

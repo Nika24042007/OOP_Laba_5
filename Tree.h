@@ -22,6 +22,7 @@ class Tree{
 
     public:
         Tree();
+        ~Tree();
         Tree(const Tree&) =delete;
         Tree(Tree&&) noexcept;
         Tree& operator=(const Tree&) =delete;

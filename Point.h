@@ -11,7 +11,7 @@ class Point{
         Point(const Point&);
         Point(Point&&) noexcept;
         Point& operator=(const Point&);
-        Point& operator=(Point&&);
+        Point& operator=(Point&&) noexcept;
         ~Point();
 
         double x()const{return x_;};
