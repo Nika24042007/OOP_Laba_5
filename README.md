@@ -10,18 +10,18 @@
 | Второй критерий | `Allcriterion` — принимает все записи|
 
 ## Структура проекта
-OOP_Laba_5/
-├── CMakeLists.txt
-├── Point.h
-├── Point.cpp
-├── Tree.h
-├── Tree.cpp
-├── Selection.h
-├── Selection.cpp
-├── Criterion.h
-├── My_criterion.h
-├── My_criterion.cpp
-├── All_criterion.h
-├── All_criterion.cpp
-├── main.cpp
-└── test_tree.cpp
+    OOP_Laba_5/
+    ├── CMakeLists.txt
+    ├── Point.h
+    ├── Point.cpp
+    ├── Tree.h
+    ├── Tree.cpp
+    ├── Selection.h
+    ├── Selection.cpp
+    ├── Criterion.h
+    ├── My_criterion.h
+    ├── My_criterion.cpp
+    ├── All_criterion.h
+    ├── All_criterion.cpp
+    ├── main.cpp
+    └── test_tree.cpp
